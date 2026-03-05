@@ -1,0 +1,39 @@
+name: Cisgenx
+author: cisgenx.com
+version: 1.0.0
+requirements:
+  minimum: '>= 2.0.0'
+  maximum: '< 3.0.0'
+props:
+  sdPosition:
+    type: String
+    default: 'left'
+    title: Sidebar Position
+    hint: Content sidebar position.
+    enum:
+      - 'hidden'
+      - 'left'
+      - 'right'
+    order: 1
+    icon: mdi-border-vertical
+  showTOC:
+    type: Boolean
+    default: true
+    title: Display the Table of Contents
+    order: 2
+  showTags:
+    type: Boolean
+    default: true
+    title: Display the Page Tags
+    order: 3
+  showSocialBar:
+    type: Boolean
+    default: false
+    title: Display the Social Links Bar
+    order: 4
+  showEditSpeedDial:
+    type: Boolean
+    default: true
+    title: Display the Edit Speed Dial
+    hint: Shown in the lower right corner of the page.
+    order: 5
